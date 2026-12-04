@@ -28,7 +28,7 @@ Praktikum-PBO/
 ├── Jobsheet13/          # Materi & proyek akhir
 ├── Kalkulator/          # Aplikasi kalkulator (tugas kelompok)
 ├── Kuis/                # Evaluasi kuis
-├── UTS_SIRAMPASIEN04/   # Project UTS — Sistem Rawat Pasien
+├── UTS_SIRAMPASIEN04/   # Project UTS: Sistem Rawat Pasien
 └── README.md
 ```
 
@@ -72,7 +72,7 @@ java NamaFile
 
 ## Author
 
-**Athaulla Hafizh** — D-IV Teknik Informatika, Politeknik Negeri Malang
+**Athaulla Hafizh**: D-IV Teknik Informatika, Politeknik Negeri Malang
 
 [![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:athaullahafizh@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/athaullahafizh/)
